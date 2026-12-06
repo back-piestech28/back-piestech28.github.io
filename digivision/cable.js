@@ -104,8 +104,8 @@ function getwebchannels() {
     ];
     const now = new Date;
     const hours = (now.getUTCHours() - 5 + 24) % 24
-    let as = "index3.html#https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8"
-    let cn = "index3.html#https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
+    let as = "index2.html#https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8"
+    let cn = "index2.html#https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
     let asbanner = "https://back-piestech28.github.io/digivision/ch7_alt.png"
     let cnbanner = "https://back-piestech28.github.io/digivision/ch7.png"
     if (hours >= 17) {
