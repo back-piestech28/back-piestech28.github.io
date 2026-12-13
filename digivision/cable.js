@@ -21,6 +21,14 @@
         ["index3.html#https://live.cdn.joj.sk/live/andromeda/cs_history-1080.m3u8", "https://back-piestech28.github.io/digivision/ch18.png"],
         ["index3.html#https://live.cdn.joj.sk/live/andromeda/cs_film-1080.m3u8", "https://back-piestech28.github.io/digivision/ch19.png"],
         ["index2.html#https://www.ta3.com/live", "https://back-piestech28.github.io/digivision/ch20.png"],
+        ["index2.html#http://mov3.co/embednhk.html?nochat=1", "https://back-piestech28.github.io/digivision/ch21.png"],
+        ["index3.html#https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8", "https://back-piestech28.github.io/digivision/ch22.png"],
+        ["index2.html#http://mov3.co/embedntv.html", "https://back-piestech28.github.io/digivision/ch23.png"],
+        ["index2.html#http://mov3.co/embedtvasahi.html", "https://back-piestech28.github.io/digivision/ch24.png"],
+        ["index2.html#http://mov3.co/embedtbs.html", "https://back-piestech28.github.io/digivision/ch25.png"],
+        ["index2.html#http://mov3.co/embedtvtokyo.html", "https://back-piestech28.github.io/digivision/ch26.png"],
+        ["index2.html#http://mov3.co/embedfujitv.html", "https://back-piestech28.github.io/digivision/ch27.png"],
+        ["index2.html#https://ok.ru/videoembed/16817561345543", "https://back-piestech28.github.io/digivision/ch28.png"],
         ["index.html", "NULL"],
     ];
     const now = new Date;
@@ -62,6 +70,14 @@ function getchinfo() {1
         ["CS History", "Historický kanál"],
         ["CS Film", "Filmový kanál"],
         ["Ta3", "Správy 24 hodín denne, 7 dní v týždni"],
+        ["NHK-G", "一般的なコンテンツ"],
+        ["NHK-E", "教育コンテンツ"],
+        ["NTV", "テレビ番組とニュース"],
+        ["TV Asahi", "バラエティ番組"],
+        ["TBS", "テレビ番組"],
+        ["TV Tokyo", "テレビ番組とアニメ"],
+        ["Fuji TV", "テレビ番組とアニメ"],
+        ["Tokyo MX", "アニメ"],
         ["Channel Name", "Channel Description"],
     ];
     return chinfodb;
@@ -89,6 +105,14 @@ function getwebchannels() {
         ["index2.html#https://live.cdn.joj.sk/live/andromeda/cs_history-1080.m3u8", "https://back-piestech28.github.io/digivision/ch18.png"],
         ["index2.html#https://live.cdn.joj.sk/live/andromeda/cs_film-1080.m3u8", "https://back-piestech28.github.io/digivision/ch19.png"],
         ["https://www.ta3.com/live", "https://back-piestech28.github.io/digivision/ch20.png"],
+        ["http://mov3.co/embednhk.html?nochat=1", "https://back-piestech28.github.io/digivision/ch21.png"],
+        ["https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8", "https://back-piestech28.github.io/digivision/ch22.png"],
+        ["http://mov3.co/embedntv.html", "https://back-piestech28.github.io/digivision/ch23.png"],
+        ["http://mov3.co/embedtvasahi.html", "https://back-piestech28.github.io/digivision/ch24.png"],
+        ["http://mov3.co/embedtbs.html", "https://back-piestech28.github.io/digivision/ch25.png"],
+        ["http://mov3.co/embedtvtokyo.html", "https://back-piestech28.github.io/digivision/ch26.png"],
+        ["http://mov3.co/embedfujitv.html", "https://back-piestech28.github.io/digivision/ch27.png"],
+        ["https://ok.ru/videoembed/16817561345543", "https://back-piestech28.github.io/digivision/ch28.png"],
     ];
     const now = new Date;
     const hours = (now.getUTCHours() - 5 + 24) % 24
