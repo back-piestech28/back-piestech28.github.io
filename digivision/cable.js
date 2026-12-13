@@ -69,7 +69,6 @@ function getwebchannels() {
         ["https://tvnow247.top/watch/comedy-central/", "https://back-piestech28.github.io/digivision/ch6.png"],
         ["index2.html#cnas", "https://back-piestech28.github.io/digivision/ch7.png"],
         ["index2.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8", "https://back-piestech28.github.io/digivision/ch8.png"],
-        ["index2.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8", "https://back-piestech28.github.io/digivision/ch8.png"],
         ["index2.html#https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8", "https://back-piestech28.github.io/digivision/ch9.png"],
         ["index2.html#https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8", "https://back-piestech28.github.io/digivision/ch10.png"],
         ["index2.html#https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8", "https://back-piestech28.github.io/digivision/ch11.png"],
