@@ -95,13 +95,13 @@ function getwebchannels() {
     let as = "index2.html#https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8";
     let cn = "index2.html#https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8";
     if (hours >= 17) {
-        channels[6] = as;
+        channeldb[6] = as;
     }
     if (hours < 6) {
-        channels[6] = as;
+        channeldb[6] = as;
     }
     if (hours >= 6 && hours < 17) {
-        channels[6] = cn;
+        channeldb[6] = cn;
     }
     tviurl = tviget(1);
     tviurl = "index2.html#" + tviurl;
