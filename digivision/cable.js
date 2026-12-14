@@ -57,6 +57,7 @@ function getchinfo() {
         ["RTP Mundo", "Conteúdo variado"],
         ["SIC", "Telenovelas"],
         ["TVI Internacional", "Telenovelas e programas de reality show"],
+        ["CNN Portugal", "Notícias 24 horas por dia, 7 dias por semana."],
         ["TNT Português", "Filmes"],
         ["AMC Português", "Filmes e séries"],
         ["Cartoon Network Português", "Desenhos animados"],
