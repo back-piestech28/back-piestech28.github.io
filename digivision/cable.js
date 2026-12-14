@@ -117,7 +117,7 @@ function getwebchannels() {
 
 
 function tviget() {
-    const url = "https://github.com/LITUATUI/M3UPT/raw/refs/heads/main/M3U/TVI_Internacional.m3u8";
+    const url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Internacional.m3u8";
     try {
         const xhr = new XMLHttpRequest();
         xhr.open("GET", url, false); // sync XHR — deprecated, see note below
