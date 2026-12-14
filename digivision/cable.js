@@ -35,7 +35,7 @@
     }
     tviurl = tviget();
     tviurl = "index3.html#" + tviurl;
-    channeldb[13][0] = tviurl;
+    channeldb[11][0] = tviurl;
     return channeldb;
 }
 
@@ -111,7 +111,7 @@ function getwebchannels() {
     }
     tviurl = tviget();
     tviurl = "index3.html#" + tviurl;
-    channeldb[12][0] = tviurl;
+    channeldb[10][0] = tviurl;
     return channeldb;
 }
 
