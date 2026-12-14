@@ -117,18 +117,41 @@ function getwebchannels() {
 
 
 function tviget() {
-    const url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Internacional.m3u8";
+    let url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Internacional.m3u8";
+    
     try {
-        const xhr = new XMLHttpRequest();
-        xhr.open("GET", url, false); // sync XHR — deprecated, see note below
+        xhr = new XMLHttpRequest();
+        xhr.open("GET", url, false); 
+        xhr.send(null);
+function tviget() {
+    let url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Internacional.m3u8";
+    try {
+        xhr = new XMLHttpRequest();
+        xhr.open("GET", url, false); 
         xhr.send(null);
 
         if (xhr.status === 200) {
-            const match = xhr.responseText.match(/https:\/\/\S+/);
-            if (match) return match[0];
+            match = xhr.responseText.match(/https:\/\/\S+/);
+            if (match) {
+                return match[0];
+            }
         }
     } catch (error) {
         console.error("Failed to fetch GitHub file synchronously:", error);
     }
+    
+    return null;
+}
+
+        if (xhr.status === 200) {
+            match = xhr.responseText.match(/https:\/\/\S+/);
+            if (match) {
+                return match[0];
+            }
+        }
+    } catch (error) {
+        console.error("Failed to fetch GitHub file synchronously:", error);
+    }
+    
     return null;
 }
