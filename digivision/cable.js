@@ -118,40 +118,21 @@ function getwebchannels() {
 
 function tviget() {
     let url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Internacional.m3u8";
-    
     try {
-        xhr = new XMLHttpRequest();
-        xhr.open("GET", url, false); 
-        xhr.send(null);
-function tviget() {
-    let url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Internacional.m3u8";
-    try {
-        xhr = new XMLHttpRequest();
-        xhr.open("GET", url, false); 
+        const xhr = new XMLHttpRequest();
+        xhr.open("GET", url, false); // false = synchronous (can freeze UI)
         xhr.send(null);
 
         if (xhr.status === 200) {
-            match = xhr.responseText.match(/https:\/\/\S+/);
+            // Extract the first URL from the M3U file
+            const match = xhr.responseText.match(/https:\/\/\S+/);
             if (match) {
                 return match[0];
             }
         }
     } catch (error) {
-        console.error("Failed to fetch GitHub file synchronously:", error);
+        console.error("Failed to fetch TVI:", error);
     }
-    
     return null;
-}
-
-        if (xhr.status === 200) {
-            match = xhr.responseText.match(/https:\/\/\S+/);
-            if (match) {
-                return match[0];
-            }
-        }
-    } catch (error) {
-        console.error("Failed to fetch GitHub file synchronously:", error);
-    }
-    
-    return null;
+}null;
 }
