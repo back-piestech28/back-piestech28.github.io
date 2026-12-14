@@ -134,5 +134,4 @@ function tviget() {
         console.error("Failed to fetch TVI:", error);
     }
     return null;
-}null;
 }
