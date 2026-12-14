@@ -110,7 +110,7 @@ function getwebchannels() {
         channeldb[6][1] = cnbanner;
     }
     tviurl = tviget();
-    tviurl = "index3.html#" + tviurl;
+    tviurl = "index2.html#" + tviurl;
     channeldb[10][0] = tviurl;
     return channeldb;
 }
