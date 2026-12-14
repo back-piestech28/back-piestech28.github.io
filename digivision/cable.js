@@ -13,6 +13,10 @@
         ["index2.html#https://sic.pt/direto", "https://back-piestech28.github.io/digivision/ch10.png"],
         ["index2.html#tvi", "https://back-piestech28.github.io/digivision/ch11.png"],
         ["index2.html#https://cnnportugal.iol.pt/direto", "https://back-piestech28.github.io/digivision/ch12.png"],
+        ["index2.html#https://embedzaum.st/tnt", "https://back-piestech28.github.io/digivision/ch13.png"],
+        ["index2.html#https://rdcanais.pro/amc", "https://back-piestech28.github.io/digivision/ch14.png"],
+        ["index2.html#https://rdcanais.pro/cartoonnetwork", "https://back-piestech28.github.io/digivision/ch15.png"],
+        ["index2.html#https://135580b51c3ade538fac8f8872294b5c.ebtv2.lat/pt_sportv1", "https://back-piestech28.github.io/digivision/ch16.png"],
         ["index.html", "NULL"],
     ];
     const now = new Date;
@@ -53,6 +57,10 @@ function getchinfo() {
         ["RTP Mundo", "Conteúdo variado"],
         ["SIC", "Telenovelas"],
         ["TVI Internacional", "Telenovelas e programas de reality show"],
+        ["TNT Português", "Filmes"],
+        ["AMC Português", "Filmes e séries"],
+        ["Cartoon Network Português", "Desenhos animados"],
+        ["Sports 1", "Canal de desporto"],
         ["Channel Name", "Channel Description"],
     ];
     const now = new Date;
@@ -90,6 +98,10 @@ function getwebchannels() {
         ["https://sic.pt/direto", "https://back-piestech28.github.io/digivision/ch10.png"],
         ["index2.html#tvi", "https://back-piestech28.github.io/digivision/ch11.png"],
         ["https://cnnportugal.iol.pt/direto", "https://back-piestech28.github.io/digivision/ch12.png"],
+        ["https://embedzaum.st/tnt", "https://back-piestech28.github.io/digivision/ch13.png"],
+        ["https://rdcanais.pro/amc", "https://back-piestech28.github.io/digivision/ch14.png"],
+        ["https://rdcanais.pro/cartoonnetwork", "https://back-piestech28.github.io/digivision/ch15.png"],
+        ["https://135580b51c3ade538fac8f8872294b5c.ebtv2.lat/pt_sportv1", "https://back-piestech28.github.io/digivision/ch16.png"],
     ];
     const now = new Date;
     const hours = (now.getUTCHours() - 5 + 24) % 24
