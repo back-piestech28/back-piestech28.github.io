@@ -9,12 +9,16 @@
         ["index2.html#https://tvnow247.top/watch/comedy-central/", "https://back-piestech28.github.io/digivision/ch6.png"],
         ["index3.html#cnas", "https://back-piestech28.github.io/digivision/ch7.png"],
         ["index3.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8", "https://back-piestech28.github.io/digivision/ch8.png"],
+        ["index3.html#https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/chunklist_b1290000_slpt.m3u8", "https://back-piestech28.github.io/digivision/ch9.png"],
+        ["index2.html#https://sic.pt/direto", "https://back-piestech28.github.io/digivision/ch10.png"],
+        ["index2.html#tvi", "https://back-piestech28.github.io/digivision/ch11.png"],
+        ["index2.html#https://cnnportugal.iol.pt/direto", "https://back-piestech28.github.io/digivision/ch12.png"],
         ["index.html", "NULL"],
     ];
     const now = new Date;
     const hours = (now.getUTCHours() - 5 + 24) % 24
     let as = "index3.html#https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8"
-    let asbanner = "https://back-piestech28.github.imegolovaniamegolovaniamegolovaniao/digivision/ch7_alt.png"
+    let asbanner = "https://back-piestech28.github.io/digivision/ch7_alt.png"
     let cn = "index3.html#https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
     let cnbanner = "https://back-piestech28.github.io/digivision/ch7.png"
     if (hours >= 17) {
@@ -29,6 +33,9 @@
         channeldb[7][0] = cn;
         channeldb[7][1] = cnbanner;
     }
+    tviurl = tviget();
+    tviurl = "index3.html#" + tviurl;
+    channeldb[13][0] = tviurl;
     return channeldb;
 }
 
@@ -43,6 +50,9 @@ function getchinfo() {
         ["Comedy Central", "Comedy Shows"],
         ["Cartoon Network", "Cartoons"],
         ["AWE", "World Telivision"],
+        ["RTP Mundo", "Conteúdo variado"],
+        ["SIC", "Telenovelas"],
+        ["TVI Internacional", "Telenovelas e programas de reality show"],
         ["Channel Name", "Channel Description"],
     ];
     const now = new Date;
@@ -76,6 +86,10 @@ function getwebchannels() {
         ["https://tvnow247.top/watch/comedy-central/", "https://back-piestech28.github.io/digivision/ch6.png"],
         ["index2.html#cnas", "https://back-piestech28.github.io/digivision/ch7.png"],
         ["index2.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8", "https://back-piestech28.github.io/digivision/ch8.png"],
+        ["index2.html#https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/chunklist_b1290000_slpt.m3u8", "https://back-piestech28.github.io/digivision/ch9.png"],
+        ["https://sic.pt/direto", "https://back-piestech28.github.io/digivision/ch10.png"],
+        ["index2.html#tvi", "https://back-piestech28.github.io/digivision/ch11.png"],
+        ["https://cnnportugal.iol.pt/direto", "https://back-piestech28.github.io/digivision/ch12.png"],
     ];
     const now = new Date;
     const hours = (now.getUTCHours() - 5 + 24) % 24
@@ -95,5 +109,41 @@ function getwebchannels() {
         channeldb[6][0] = cn;
         channeldb[6][1] = cnbanner;
     }
+    tviurl = tviget();
+    tviurl = "index3.html#" + tviurl;
+    channeldb[12][0] = tviurl;
     return channeldb;
+}
+
+function tviget() {
+    let url = "https://github.com/LITUATUI/M3UPT/raw/refs/heads/main/M3U/TVI_Internacional.m3u8";
+    try {
+        xhr = new XMLHttpRequest();
+        xhr.open("GET", url, false); 
+        xhr.send(null);
+
+        if (xhr.status === 200) {
+            match = xhr.responseText.match(/https:\/\/\S+/);
+            if (match) {
+                return match[0];
+            }
+        }
+    } catch (error) {
+        console.error("Failed to fetch GitHub file synchronously:", error);
+    }
+    
+    return null;
+}
+
+        if (xhr.status === 200) {
+            match = xhr.responseText.match(/https:\/\/\S+/);
+            if (match) {
+                return match[0];
+            }
+        }
+    } catch (error) {
+        console.error("Failed to fetch GitHub file synchronously:", error);
+    }
+    
+    return null;
 }
