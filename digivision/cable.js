@@ -9,14 +9,28 @@
         ["index2.html#https://tvnow247.top/watch/comedy-central/", "https://back-piestech28.github.io/digivision/ch6.png"],
         ["index3.html#cnas", "https://back-piestech28.github.io/digivision/ch7.png"],
         ["index3.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8", "https://back-piestech28.github.io/digivision/ch8.png"],
-        ["index3.html#https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/chunklist_b1290000_slpt.m3u8", "https://back-piestech28.github.io/digivision/ch9.png"],
-        ["index2.html#https://sic.pt/direto", "https://back-piestech28.github.io/digivision/ch10.png"],
-        ["index2.html#tvi", "https://back-piestech28.github.io/digivision/ch11.png"],
-        ["index2.html#https://cnnportugal.iol.pt/direto", "https://back-piestech28.github.io/digivision/ch12.png"],
-        ["index2.html#https://embedzaum.st/tnt", "https://back-piestech28.github.io/digivision/ch13.png"],
-        ["index2.html#https://rdcanais.pro/amc", "https://back-piestech28.github.io/digivision/ch14.png"],
-        ["index2.html#https://rdcanais.pro/cartoonnetwork", "https://back-piestech28.github.io/digivision/ch15.png"],
-        ["index2.html#https://135580b51c3ade538fac8f8872294b5c.ebtv2.lat/pt_sportv1", "https://back-piestech28.github.io/digivision/ch16.png"],
+        ["index2.html#https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch9.png"],
+        ["index2.html#https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch10.png"],
+        ["index2.html#https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch11.png"],
+        ["index2.html#https://www.stvr.sk/embed/live/15?embed_page_category=televizia%3Bsport%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch12.png"],
+        ["index2.html#https://media.joj.sk/embed/3Yz1gBQeKTs?autoplay=1", "https://back-piestech28.github.io/digivision/ch13.png"],
+        ["index2.html#https://media.joj.sk/embed/DKZwKhUlV3i?autoplay=1", "https://back-piestech28.github.io/digivision/ch14.png"],
+        ["index2.html#https://media.joj.sk/embed/3al7RoqzT3y?autoplay=1", "https://back-piestech28.github.io/digivision/ch15.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/joj_sport-1080.m3u8", "https://back-piestech28.github.io/digivision/ch16.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/joj_news-1080.m3u8", "https://back-piestech28.github.io/digivision/ch17.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/family-720.m3u8", "https://back-piestech28.github.io/digivision/ch18.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/cinema-720.m3u8", "https://back-piestech28.github.io/digivision/ch19.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/jojko-1080.m3u8", "https://back-piestech28.github.io/digivision/ch20.png"],
+        ["index2.html#https://media.cms.markiza.sk/embed/markiza-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch21.png"],
+        ["index2.html#https://media.cms.markiza.sk/embed/doma-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch22.png"],
+        ["index2.html#https://media.cms.markiza.sk/embed/dajto-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch23.png"],
+        ["index2.html#https://media.cms.markiza.sk/embed/krimi-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch24.png"],
+        ["index2.html#https://media.cms.markiza.sk/embed/klasik-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch25.png"],
+        ["index2.html#https://media.cms.markiza.sk/embed/DsGMde5p69Z", "https://back-piestech28.github.io/digivision/ch26.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/cs_history-1080.m3u8", "https://back-piestech28.github.io/digivision/ch27.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/cs_film-1080.m3u8", "https://back-piestech28.github.io/digivision/ch28.png"],
+        ["index3.html#https://live.cdn.joj.sk/live/andromeda/cs_mystery-1080.m3u8", "https://back-piestech28.github.io/digivision/ch29.png"],
+        ["index2.html#https://www.ta3.com/live", "https://back-piestech28.github.io/digivision/ch30.png"],
         ["index.html", "NULL"],
     ];
     const now = new Date;
@@ -37,9 +51,6 @@
         channeldb[7][0] = cn;
         channeldb[7][1] = cnbanner;
     }
-    tviurl = tviget();
-    tviurl = "index3.html#" + tviurl;
-    channeldb[11][0] = tviurl;
     return channeldb;
 }
 
@@ -54,14 +65,28 @@ function getchinfo() {
         ["Comedy Central", "Comedy Shows"],
         ["Cartoon Network", "Cartoons"],
         ["AWE", "World Telivision"],
-        ["RTP Mundo", "Conteúdo variado"],
-        ["SIC", "Telenovelas"],
-        ["TVI Internacional", "Telenovelas e programas de reality show"],
-        ["CNN Portugal", "Notícias 24 horas por dia, 7 dias por semana."],
-        ["TNT Português", "Filmes"],
-        ["AMC Português", "Filmes e séries"],
-        ["Cartoon Network Português", "Desenhos animados"],
-        ["Sports 1", "Canal de desporto"],
+        ["Jednotka", "Všeobecný obsah"],
+        ["Dvojka", "Všeobecný a vzdelávací obsah"],
+        [":24", "Správy 24 hodín denne, 7 dní v týždni"],
+        [":ŠPORT", "Šport 24 hodín denne, 7 dní v týždni"],
+        ["JOJ", "Televízne programy a filmy"],
+        ["JOJ Plus", "Americké televízne relácie"],
+        ["JOJ WAU", "Prémiový televízny kanál"],
+        ["JOJ SPORT", "Šport 24 hodín denne, 7 dní v týždni"],
+        ["JOJ 24", "Správy 24 hodín denne, 7 dní v týždni"],
+        ["JOJ Family", "Rodinné relácie a filmy"],
+        ["JOJ Cinema", "Filmy"],
+        ["JOJKO", "Kreslené filmy"],
+        ["Markíza", "Rodinný obsah"],
+        ["Doma", "Televízne relácie pre ženy"],
+        ["Dajto", "Televízne relácie pre mužov"],
+        ["Krimi", "Kriminálne seriály"],
+        ["Klasik", "Klasické televízne relácie"],
+        ["TN Live", "Správy 24 hodín denne, 7 dní v týždni"],
+        ["CS History", "Historický kanál"],
+        ["CS Film", "Filmový kanál"],
+        ["CS Mystery", "Mysteriózne filmy"],
+        ["Ta3", "Správy 24 hodín denne, 7 dní v týždni"],
         ["Channel Name", "Channel Description"],
     ];
     const now = new Date;
@@ -95,14 +120,28 @@ function getwebchannels() {
         ["https://tvnow247.top/watch/comedy-central/", "https://back-piestech28.github.io/digivision/ch6.png"],
         ["index2.html#cnas", "https://back-piestech28.github.io/digivision/ch7.png"],
         ["index2.html#https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8", "https://back-piestech28.github.io/digivision/ch8.png"],
-        ["index2.html#https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/chunklist_b1290000_slpt.m3u8", "https://back-piestech28.github.io/digivision/ch9.png"],
-        ["https://sic.pt/direto", "https://back-piestech28.github.io/digivision/ch10.png"],
-        ["index2.html#tvi", "https://back-piestech28.github.io/digivision/ch11.png"],
-        ["https://cnnportugal.iol.pt/direto", "https://back-piestech28.github.io/digivision/ch12.png"],
-        ["https://embedzaum.st/tnt", "https://back-piestech28.github.io/digivision/ch13.png"],
-        ["https://rdcanais.pro/amc", "https://back-piestech28.github.io/digivision/ch14.png"],
-        ["https://rdcanais.pro/cartoonnetwork", "https://back-piestech28.github.io/digivision/ch15.png"],
-        ["https://135580b51c3ade538fac8f8872294b5c.ebtv2.lat/pt_sportv1", "https://back-piestech28.github.io/digivision/ch16.png"],
+        ["https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch9.png"],
+        ["https://www.stvr.sk/embed/live/2?embed_page_category=televizia%3Blive-2%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch10.png"],
+        ["https://www.stvr.sk/embed/live/1?embed_page_category=televizia%3Blive-1%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch11.png"],
+        ["https://www.stvr.sk/embed/live/15?embed_page_category=televizia%3Bsport%3B&ima_enabled=1", "https://back-piestech28.github.io/digivision/ch12.png"],
+        ["https://media.joj.sk/embed/3Yz1gBQeKTs?autoplay=1", "https://back-piestech28.github.io/digivision/ch13.png"],
+        ["https://media.joj.sk/embed/DKZwKhUlV3i?autoplay=1", "https://back-piestech28.github.io/digivision/ch14.png"],
+        ["https://media.joj.sk/embed/3al7RoqzT3y?autoplay=1", "https://back-piestech28.github.io/digivision/ch15.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/joj_sport-1080.m3u8", "https://back-piestech28.github.io/digivision/ch16.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/joj_news-1080.m3u8", "https://back-piestech28.github.io/digivision/ch17.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/family-720.m3u8", "https://back-piestech28.github.io/digivision/ch18.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/cinema-720.m3u8", "https://back-piestech28.github.io/digivision/ch19.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/jojko-1080.m3u8", "https://back-piestech28.github.io/digivision/ch20.png"],
+        ["https://media.cms.markiza.sk/embed/markiza-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch21.png"],
+        ["https://media.cms.markiza.sk/embed/doma-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch22.png"],
+        ["https://media.cms.markiza.sk/embed/dajto-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch23.png"],
+        ["https://media.cms.markiza.sk/embed/krimi-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch24.png"],
+        ["https://media.cms.markiza.sk/embed/klasik-live?autoplay=any", "https://back-piestech28.github.io/digivision/ch25.png"],
+        ["https://media.cms.markiza.sk/embed/DsGMde5p69Z", "https://back-piestech28.github.io/digivision/ch26.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/cs_history-1080.m3u8", "https://back-piestech28.github.io/digivision/ch27.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/cs_film-1080.m3u8", "https://back-piestech28.github.io/digivision/ch28.png"],
+        ["index2.html#https://live.cdn.joj.sk/live/andromeda/cs_mystery-1080.m3u8", "https://back-piestech28.github.io/digivision/ch29.png"],
+        ["https://www.ta3.com/live", "https://back-piestech28.github.io/digivision/ch30.png"],
     ];
     const now = new Date;
     const hours = (now.getUTCHours() - 5 + 24) % 24
@@ -122,29 +161,5 @@ function getwebchannels() {
         channeldb[6][0] = cn;
         channeldb[6][1] = cnbanner;
     }
-    tviurl = tviget();
-    tviurl = "index2.html#" + tviurl;
-    channeldb[10][0] = tviurl;
     return channeldb;
-}
-
-
-function tviget() {
-    let url = "https://raw.githubusercontent.com/LITUATUI/M3UPT/refs/heads/main/M3U/TVI_Internacional.m3u8";
-    try {
-        const xhr = new XMLHttpRequest();
-        xhr.open("GET", url, false); // false = synchronous (can freeze UI)
-        xhr.send(null);
-
-        if (xhr.status === 200) {
-            // Extract the first URL from the M3U file
-            const match = xhr.responseText.match(/https:\/\/\S+/);
-            if (match) {
-                return match[0];
-            }
-        }
-    } catch (error) {
-        console.error("Failed to fetch TVI:", error);
-    }
-    return null;
 }
